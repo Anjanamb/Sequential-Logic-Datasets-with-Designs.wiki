@@ -48,3 +48,6 @@ Click the Run Simulation button to run the simulation for 100ps. This is going t
 
 ![image](https://user-images.githubusercontent.com/57900949/211617472-88d0e75f-c545-4f62-ab95-efa9339839dc.png)
 
+Reference
+
+"Quartus/Modelsim Tutorial,"   Edg, Jan., 2011. https://edg.uchicago.edu/software/altera/quartus_tutorial/(accessed Jan. 10, 2023).
