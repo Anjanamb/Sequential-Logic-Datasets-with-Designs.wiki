@@ -1,3 +1,4 @@
+## Simulating the Project 
 We will use Modelsim-Altera to perform a functional simulation.
 
 Start Modelsim and do File -> Change Directory
