@@ -10,3 +10,5 @@ The following list shows all of the sequential circuits we have created up to no
 5. > SIPO shift register circuits
 6. > SISO shift register circuits
 7. > PISO shift register circuits
+
+You can see the procedure we used to create those circuits as well as an example for each type of circuit, including the block diagram and the wave form we obtained after simulating the circuit, on the following pages.
